@@ -1,0 +1,107 @@
+/* 1. VARIABLES : On définit les couleurs ici pour les réutiliser facilement */
+:root {
+  --vert-principal: #0b9e4a;
+  --vert-fonce: #0a7c3c;
+  --fond-creme: #fff8ee;
+  --texte-noir: #1c1c1c;
+  --blanc-pur: #ffffff;
+}
+
+/* 2. STYLE GLOBAL */
+* {
+  box-sizing: border-box; /* Pour que les marges ne cassent pas la largeur */
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: var(--texte-noir);
+  background-color: var(--fond-creme);
+}
+
+/* 3. EN-TÊTE (Le titre en haut) */
+header {
+  background: var(--blanc-pur);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  color: var(--vert-principal);
+  margin: 0;
+}
+
+/* 4. NAVIGATION (Le menu) */
+nav {
+  background: var(--blanc-pur);
+  padding: 10px;
+  position: sticky; /* Le menu reste en haut quand on scroll */
+  top: 0;
+  border-bottom: 2px solid var(--vert-principal);
+}
+
+nav ul {
+  list-style: none; /* Enlève les points du menu */
+  display: flex;    /* Aligne les éléments côte à côte */
+  justify-content: center;
+  gap: 20px;       /* Espace entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--texte-noir);
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--vert-principal);
+}
+
+/* 5. CONTENU PRINCIPAL */
+main {
+  max-width: 800px; /* Largeur max pour que ce soit lisible */
+  margin: 20px auto;
+  padding: 20px;
+}
+
+section {
+  background: var(--blanc-pur);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px; /* Bords arrondis */
+}
+
+h2 {
+  color: var(--vert-fonce);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+}
+
+/* 6. PIED DE PAGE */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--blanc-pur);
+  margin-top: 40px;
+}
+
+/* 7. PETIT BOUTON "RETOUR EN HAUT" */
+.retour-haut {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: var(--vert-principal);
+  color: white !important;
+  border-radius: 5px;
+  text-decoration: none;
+}
